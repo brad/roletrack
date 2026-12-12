@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Documentation &amp; Support — RoleTrack by Unicordion</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header>
+    <div class="nav-wrap">
+      <a class="brand" href="./">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+          <rect x="2" y="2" width="20" height="20" rx="5" fill="#0C66E4"/>
+          <rect x="6" y="7" width="8" height="2.5" rx="1.25" fill="#FFFFFF"/>
+          <rect x="6" y="11" width="12" height="2.5" rx="1.25" fill="#85B8FF"/>
+          <rect x="6" y="15" width="5.5" height="2.5" rx="1.25" fill="#57D9A3"/>
+          <circle cx="16.5" cy="16.25" r="2.25" fill="#FFFFFF"/>
+        </svg>
+        <span>RoleTrack <span class="brand-sub">by Unicordion</span></span>
+      </a>
+      <nav>
+        <a href="./">Overview</a>
+        <a href="support.html" class="active">Docs &amp; Support</a>
+        <a href="privacy.html">Privacy Policy</a>
+        <a href="terms.html">Terms of Service</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <h1>Documentation &amp; Support</h1>
+    <p class="lead">
+      Get up and running with RoleTrack in Jira Cloud in under two minutes, or reach out anytime
+      for help.
+    </p>
+
+    <div class="callout">
+      <strong>Need help?</strong> Email
+      <a href="mailto:bradpitcher@gmail.com">bradpitcher@gmail.com</a> with your question or feature
+      request. We typically respond within 1 business day.
+    </div>
+
+    <h2>Quick Start Guide</h2>
+    <ol>
+      <li>
+        <strong>Split an issue by role:</strong> Open any Jira issue, click
+        <strong>Role Estimates &amp; Time</strong>, and click <strong>+ Add / Edit Role</strong> to
+        add estimates (e.g., <code>4h</code>, <code>1d 2h</code>) and optional assignees per role.
+      </li>
+      <li>
+        <strong>Log time per role:</strong> Click <strong>Log</strong> beside any role in the panel
+        to create a native Jira worklog tagged to that role and automatically update remaining time.
+        Any worklogs entered through Jira&rsquo;s native <em>Log work</em> dialog can also be tagged
+        in the <strong>Role Worklogs</strong> activity tab.
+      </li>
+      <li>
+        <strong>View Sprint, Backlog &amp; Board capacity:</strong> Open
+        <strong>Role Capacity &amp; Estimates</strong> from your project sidebar (or use the
+        Sprint, Backlog, and Board action menus) to see rollups by Role, Person, or Status—plus
+        CSV export and Bulk CSV Estimate Import.
+      </li>
+      <li>
+        <strong>Customize roles per project:</strong> Project Administrators can configure custom
+        roles, weekly capacity hours, auto-assign workflow statuses, and native Time Tracking sync
+        under <strong>Project Settings &rarr; RoleTrack Settings</strong>.
+      </li>
+    </ol>
+
+    <h2>JQL Search Aliases</h2>
+    <p>RoleTrack indexes flat issue properties so you can filter issues in Jira JQL:</p>
+    <ul>
+      <li><code>rtHasRoles = "true"</code> — Issues with role estimates</li>
+      <li><code>rtRoles = "dev"</code> — Issues with a specific role key</li>
+      <li><code>rtRemainingRoles = "qa"</code> — Issues with remaining work for a role</li>
+      <li><code>rtTotalRemSec &gt; 0</code> — Issues with remaining role time</li>
+    </ul>
+
+    <h2>Frequently Asked Questions</h2>
+    <h3>Does RoleTrack work with both Company-managed and Team-managed projects?</h3>
+    <p>
+      Yes. RoleTrack works in both project types and automatically respects your Jira site&rsquo;s
+      time-tracking configuration (hours per day and days per week).
+    </p>
+
+    <h3>Does RoleTrack send any data outside Jira?</h3>
+    <p>
+      No. RoleTrack is built 100% on Atlassian Forge with zero external servers or network egress.
+      See our <a href="privacy.html">Privacy Policy</a> for full details.
+    </p>
+  </main>
+
+  <footer>
+    <div class="footer-wrap">
+      <span>&copy; 2026 Unicordion. All rights reserved.</span>
+      <span>Contact: <a href="mailto:bradpitcher@gmail.com">bradpitcher@gmail.com</a></span>
+    </div>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — RoleTrack by Unicordion</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header>
+    <div class="nav-wrap">
+      <a class="brand" href="./">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+          <rect x="2" y="2" width="20" height="20" rx="5" fill="#0C66E4"/>
+          <rect x="6" y="7" width="8" height="2.5" rx="1.25" fill="#FFFFFF"/>
+          <rect x="6" y="11" width="12" height="2.5" rx="1.25" fill="#85B8FF"/>
+          <rect x="6" y="15" width="5.5" height="2.5" rx="1.25" fill="#57D9A3"/>
+          <circle cx="16.5" cy="16.25" r="2.25" fill="#FFFFFF"/>
+        </svg>
+        <span>RoleTrack <span class="brand-sub">by Unicordion</span></span>
+      </a>
+      <nav>
+        <a href="./">Overview</a>
+        <a href="support.html">Docs &amp; Support</a>
+        <a href="privacy.html" class="active">Privacy Policy</a>
+        <a href="terms.html">Terms of Service</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <span class="badge">Zero External Storage · Runs on Atlassian</span>
+    <h1>Privacy Policy</h1>
+    <p class="meta">Effective Date: December 12, 2026 · Last Updated: December 12, 2026</p>
+
+    <div class="callout">
+      <strong>Summary:</strong> RoleTrack is a pure Atlassian Forge application with zero external
+      servers, zero third-party analytics, and zero data egress. All app data remains strictly
+      inside your Atlassian Jira Cloud instance.
+    </div>
+
+    <h2>1. Who We Are</h2>
+    <p>
+      RoleTrack (&ldquo;the App&rdquo;) is developed and maintained by <strong>Unicordion</strong>
+      (&ldquo;we,&rdquo; &ldquo;us,&rdquo; or &ldquo;our&rdquo;). If you have questions about this
+      Privacy Policy or our privacy practices, contact us at
+      <a href="mailto:bradpitcher@gmail.com">bradpitcher@gmail.com</a>.
+    </p>
+
+    <h2>2. Data Architecture &amp; Hosting</h2>
+    <p>
+      RoleTrack runs exclusively on Atlassian&rsquo;s <strong>Forge</strong> cloud platform and is
+      designed to meet the <em>Runs on Atlassian</em> zero-egress standard:
+    </p>
+    <ul>
+      <li><strong>No external servers:</strong> We do not operate external backend servers or databases for the App.</li>
+      <li><strong>No external network requests:</strong> The App manifest declares zero external egress domains. Your Jira data never leaves Atlassian&rsquo;s cloud boundary.</li>
+      <li><strong>In-Jira storage only:</strong> Role definitions, project configuration, and per-issue role estimate/worklog mappings are stored exclusively inside Jira&rsquo;s native Project Properties and Issue Entity Properties within your Jira Cloud site.</li>
+      <li><strong>Data residency:</strong> Because all data stays inside your Jira Cloud site and Forge runtime, data residency is governed directly by your Atlassian Cloud site&rsquo;s data residency settings.</li>
+    </ul>
+
+    <h2>3. Personal Data</h2>
+    <p>
+      <strong>The App does not copy, export, or store personal data outside Jira.</strong>
+    </p>
+    <ul>
+      <li>
+        When you assign a team member to a role on an issue, RoleTrack stores only the user&rsquo;s
+        opaque Atlassian <code>accountId</code> reference inside that Jira issue&rsquo;s entity
+        property—never display names, email addresses, or avatars.
+      </li>
+      <li>
+        User names and avatars are rendered dynamically at view time by Atlassian&rsquo;s native
+        Forge UI Kit components using Jira&rsquo;s built-in profile visibility and permission
+        controls.
+      </li>
+      <li>
+        RoleTrack does not collect telemetry, behavioral tracking, advertising identifiers, or
+        third-party cookies.
+      </li>
+    </ul>
+
+    <h2>4. Permissions &amp; Jira API Access</h2>
+    <p>
+      RoleTrack requests only the minimum Jira Cloud scopes required to provide its features:
+      reading and writing Jira issue details, worklogs, and entity/project properties, reading
+      project metadata and user references for role pickers, and reading Jira Software boards,
+      backlogs, and sprints for capacity rollups. Interactive actions run with the signed-in
+      user&rsquo;s Jira permissions.
+    </p>
+
+    <h2>5. Support &amp; Marketplace Communications</h2>
+    <p>
+      If you email us for customer support or purchase a license through the Atlassian Marketplace,
+      we may receive your contact details (such as your name, email address, and organization name)
+      solely to respond to your inquiry, provide technical support, or fulfill licensing and tax
+      recordkeeping obligations. We never sell or rent customer information to third parties.
+    </p>
+
+    <h2>6. Data Retention &amp; Deletion</h2>
+    <p>
+      Because RoleTrack stores data solely inside your Jira Cloud instance (as Issue and Project
+      Properties):
+    </p>
+    <ul>
+      <li>Your Jira administrators control retention and deletion of issues and projects directly within Jira.</li>
+      <li>Uninstalling the App immediately revokes the App&rsquo;s access to your Jira site.</li>
+      <li>For support emails sent to us, you may request deletion at any time by emailing <a href="mailto:bradpitcher@gmail.com">bradpitcher@gmail.com</a>.</li>
+    </ul>
+
+    <h2>7. Your Privacy Rights (GDPR / CCPA)</h2>
+    <p>
+      Depending on your jurisdiction, you may have rights to access, correct, export, or delete
+      personal information. For any data stored within Jira, your organization&rsquo;s Jira
+      administrator acts as the data controller and can manage or erase data using Atlassian&rsquo;s
+      native tools. For any support communications held by Unicordion, email
+      <a href="mailto:bradpitcher@gmail.com">bradpitcher@gmail.com</a> and we will respond within
+      30 days.
+    </p>
+
+    <h2>8. Changes to This Policy</h2>
+    <p>
+      We may update this Privacy Policy from time to time to reflect platform or feature changes.
+      Any updates will be posted on this page with an updated &ldquo;Last Updated&rdquo; date.
+    </p>
+  </main>
+
+  <footer>
+    <div class="footer-wrap">
+      <span>&copy; 2026 Unicordion. All rights reserved.</span>
+      <span>Contact: <a href="mailto:bradpitcher@gmail.com">bradpitcher@gmail.com</a></span>
+    </div>
+  </footer>
+</body>
+</html>
