@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Moving from Agile Remaining Estimate Counter to RoleTrack (Atlassian Forge)</title>
+  <meta name="description" content="Looking for an Atlassian Forge replacement for Agile Remaining Estimate Counter before Connect End-of-Support (Jan 31, 2027)? RoleTrack rolls up remaining estimates across Sprints, Backlogs, and Boards with zero external egress." />
+  <link rel="canonical" href="https://brad.github.io/roletrack/site/moving-from-agile-remaining-estimate-counter.html" />
+  <link rel="stylesheet" href="styles.css" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Does RoleTrack replace Agile Remaining Estimate Counter on Jira Cloud?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes. RoleTrack adds one-click remaining estimate and capacity rollups directly to Jira Software Sprint, Backlog, and Board action menus—built 100% on Atlassian Forge (Runs on Atlassian) with zero external egress."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "How does RoleTrack handle subtasks in remaining estimate totals?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "RoleTrack includes automatic subtask deduplication so parent issues and subtasks are never double-counted, plus an Exclude Done toggle to focus strictly on open remaining work."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Can I break down remaining estimates by assignee, status, or role?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes. Every Sprint, Backlog, and Board capacity rollup lets you slice remaining time by Role, Person (Assignee), or Issue Status and export the table to CSV."
+        }
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <header>
+    <div class="nav-wrap">
+      <a class="brand" href="./">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+          <rect x="2" y="2" width="20" height="20" rx="5" fill="#0C66E4"/>
+          <rect x="6" y="7" width="8" height="2.5" rx="1.25" fill="#FFFFFF"/>
+          <rect x="6" y="11" width="12" height="2.5" rx="1.25" fill="#85B8FF"/>
+          <rect x="6" y="15" width="5.5" height="2.5" rx="1.25" fill="#57D9A3"/>
+          <circle cx="16.5" cy="16.25" r="2.25" fill="#FFFFFF"/>
+        </svg>
+        <span>RoleTrack <span class="brand-sub">by Unicordion</span></span>
+      </a>
+      <nav>
+        <a href="./">Overview</a>
+        <a href="support.html">Docs &amp; Support</a>
+        <a href="privacy.html">Privacy Policy</a>
+        <a href="terms.html">Terms of Service</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <span class="badge">Connect EOS Migration Guide · Pure Forge · Runs on Atlassian</span>
+    <h1>Moving from Agile Remaining Estimate Counter to RoleTrack</h1>
+    <p class="lead">
+      With Atlassian Connect reaching End-of-Support on <strong>January 31, 2027</strong>, teams using
+      <em>Agile Remaining Estimate Counter</em> need a modern Atlassian Forge replacement for Sprint, Backlog,
+      and Board remaining-time rollups. <strong>RoleTrack</strong> delivers instant capacity rollups natively inside
+      Jira Software—with zero external servers, subtask deduplication, and optional per-role estimation.
+    </p>
+
+    <div class="callout">
+      <strong>Zero setup required for rollups:</strong> Install RoleTrack, open any Jira Sprint, Backlog, or Board
+      action menu, and launch <em>RoleTrack Capacity Rollup</em> immediately. Free for teams up to 10 users.
+    </div>
+
+    <h2>Side-by-Side Comparison</h2>
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>Capability</th>
+            <th>RoleTrack (Forge)</th>
+            <th>Legacy Connect App</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>Platform &amp; Longevity</strong></td>
+            <td>100% Atlassian Forge (<strong>Runs on Atlassian</strong> eligible)</td>
+            <td>Atlassian Connect (End-of-Support Jan 31, 2027)</td>
+          </tr>
+          <tr>
+            <td><strong>Sprint, Backlog &amp; Board Rollups</strong></td>
+            <td>Native Jira Software Sprint, Backlog, and Board menu actions</td>
+            <td>Board / Sprint counter</td>
+          </tr>
+          <tr>
+            <td><strong>Breakdown Views</strong></td>
+            <td>Group by <strong>Role</strong>, <strong>Assignee</strong>, or <strong>Status</strong></td>
+            <td>Total / assignee counter</td>
+          </tr>
+          <tr>
+            <td><strong>Subtask Deduplication</strong></td>
+            <td>Automatic deduplication prevents double-counting parent + subtask time</td>
+            <td>Manual care required</td>
+          </tr>
+          <tr>
+            <td><strong>Exclude Done &amp; Capacity Alerts</strong></td>
+            <td>One-click <em>Exclude Done</em> toggle + sprint capacity utilization warnings</td>
+            <td>Basic totals</td>
+          </tr>
+          <tr>
+            <td><strong>CSV Export &amp; JQL Queries</strong></td>
+            <td>One-click CSV export + JQL search via <code>rtTotalRemSec</code></td>
+            <td>Limited</td>
+          </tr>
+          <tr>
+            <td><strong>Data Privacy</strong></td>
+            <td>Zero external egress; inherits your Jira Cloud Data Residency</td>
+            <td>External Connect host</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h2>Switch in Under 2 Minutes</h2>
+    <ol>
+      <li>
+        <strong>Install RoleTrack on Jira Cloud:</strong> No external accounts, webhooks, or API tokens needed—RoleTrack
+        runs natively inside Atlassian Forge.
+      </li>
+      <li>
+        <strong>Open any Sprint, Backlog, or Board:</strong> Click the <code>&hellip;</code> action menu on your sprint,
+        backlog, or board and select <em>RoleTrack Capacity Rollup</em>.
+      </li>
+      <li>
+        <strong>Configure sprint capacity (optional):</strong> In <em>Project settings</em> &rarr; <em>RoleTrack Settings</em>,
+        set sprint length and hours per day to highlight over-capacity roles and assignees automatically.
+      </li>
+    </ol>
+
+    <h2>Questions or Feature Requests?</h2>
+    <p>
+      Reach us directly at <a href="mailto:unicordion@proton.me">unicordion@proton.me</a>—we typically reply within
+      1 business day.
+    </p>
+
+    <h2>Related Guides</h2>
+    <ul>
+      <li><a href="moving-from-tracking-and-estimation.html">Moving from Tracking &amp; Estimation for Jira to RoleTrack</a></li>
+      <li><a href="support.html">RoleTrack Documentation &amp; Support</a></li>
+      <li><a href="privacy.html">Privacy &amp; Zero-Egress Security Architecture</a></li>
+    </ul>
+  </main>
+
+  <footer>
+    <div class="footer-wrap">
+      <span>&copy; 2026 Unicordion. All rights reserved.</span>
+      <span>Contact: <a href="mailto:unicordion@proton.me">unicordion@proton.me</a></span>
+    </div>
+  </footer>
+</body>
+</html>

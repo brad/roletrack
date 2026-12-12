@@ -180,6 +180,35 @@ code {
   font-size: 0.9em;
 }
 
+.table-wrap {
+  overflow-x: auto;
+  margin: 20px 0;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.93rem;
+}
+
+th, td {
+  padding: 11px 14px;
+  text-align: left;
+  border-bottom: 1px solid var(--border);
+  vertical-align: top;
+}
+
+th {
+  background: var(--surface);
+  font-weight: 600;
+}
+
+tr:last-child td {
+  border-bottom: none;
+}
+
 footer {
   border-top: 1px solid var(--border);
   background: var(--surface);

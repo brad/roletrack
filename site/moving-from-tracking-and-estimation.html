@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Moving from Tracking &amp; Estimation for Jira to RoleTrack (Atlassian Forge)</title>
+  <meta name="description" content="Migrate from Tracking &amp; Estimation for Jira before Atlassian Connect End-of-Support (Jan 31, 2027). RoleTrack is a pure Forge, zero-egress replacement with per-role estimates, native worklog sync, sprint rollups, and CSV bulk import." />
+  <link rel="canonical" href="https://brad.github.io/roletrack/site/moving-from-tracking-and-estimation.html" />
+  <link rel="stylesheet" href="styles.css" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Is RoleTrack a pure Atlassian Forge replacement for Tracking & Estimation for Jira?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes. RoleTrack is built 100% on Atlassian Forge (Runs on Atlassian) with zero external servers or data egress. It replaces legacy Connect per-role estimation and worklog tracking ahead of Atlassian Connect End-of-Support on January 31, 2027."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "How do I migrate existing role estimates from Tracking & Estimation for Jira?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Export your current issue estimates to CSV, configure matching project roles in RoleTrack Settings, and upload the CSV into RoleTrack's built-in Bulk CSV Estimate Importer. Dry-run preview validates every row before applying changes."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Does RoleTrack sync with native Jira Time Tracking and worklogs?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes. RoleTrack updates native Jira Original Estimate, Remaining Estimate, and Worklogs automatically, and reconciles worklogs created or deleted through Jira's standard Log Work dialog."
+        }
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <header>
+    <div class="nav-wrap">
+      <a class="brand" href="./">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+          <rect x="2" y="2" width="20" height="20" rx="5" fill="#0C66E4"/>
+          <rect x="6" y="7" width="8" height="2.5" rx="1.25" fill="#FFFFFF"/>
+          <rect x="6" y="11" width="12" height="2.5" rx="1.25" fill="#85B8FF"/>
+          <rect x="6" y="15" width="5.5" height="2.5" rx="1.25" fill="#57D9A3"/>
+          <circle cx="16.5" cy="16.25" r="2.25" fill="#FFFFFF"/>
+        </svg>
+        <span>RoleTrack <span class="brand-sub">by Unicordion</span></span>
+      </a>
+      <nav>
+        <a href="./">Overview</a>
+        <a href="support.html">Docs &amp; Support</a>
+        <a href="privacy.html">Privacy Policy</a>
+        <a href="terms.html">Terms of Service</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <span class="badge">Connect EOS Migration Guide · Pure Forge · Runs on Atlassian</span>
+    <h1>Moving from Tracking &amp; Estimation for Jira to RoleTrack</h1>
+    <p class="lead">
+      Atlassian Connect reaches End-of-Support on <strong>January 31, 2027</strong>. If your team relies on
+      <em>Tracking &amp; Estimation for Jira</em> to split issue estimates and worklogs across roles (Dev, QA, UX, Product),
+      <strong>RoleTrack</strong> gives you a drop-in, zero-egress Atlassian Forge replacement—plus built-in Sprint/Backlog
+      capacity rollups and a CSV bulk importer to migrate active projects in minutes.
+    </p>
+
+    <div class="callout">
+      <strong>Built for zero-friction migration:</strong> RoleTrack stores all role estimates inside native Jira Project and
+      Issue Entity Properties with <strong>zero external servers</strong>, syncs cleanly with native Jira Time Tracking, and is
+      <strong>free for teams up to 10 users</strong>.
+    </div>
+
+    <h2>Side-by-Side Comparison</h2>
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>Capability</th>
+            <th>RoleTrack (Forge)</th>
+            <th>Legacy Connect App</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>Platform &amp; Longevity</strong></td>
+            <td>100% Atlassian Forge (<strong>Runs on Atlassian</strong> eligible)</td>
+            <td>Atlassian Connect (End-of-Support Jan 31, 2027)</td>
+          </tr>
+          <tr>
+            <td><strong>Data Residency &amp; Security</strong></td>
+            <td>Zero external egress; all data stays inside your Jira Cloud site</td>
+            <td>External hosted server required</td>
+          </tr>
+          <tr>
+            <td><strong>Per-Role Estimates &amp; Assignees</strong></td>
+            <td>Custom roles per project, Original &amp; Remaining estimates, role owners</td>
+            <td>Supported</td>
+          </tr>
+          <tr>
+            <td><strong>Native Jira Time Tracking Sync</strong></td>
+            <td>Automatic two-way sync on log, edit, and delete (including native Jira Log Work)</td>
+            <td>Supported</td>
+          </tr>
+          <tr>
+            <td><strong>Status-Based Auto-Assignment</strong></td>
+            <td>Configurable status-to-role auto-assignment rules per project</td>
+            <td>Limited / manual</td>
+          </tr>
+          <tr>
+            <td><strong>Sprint, Backlog &amp; Board Capacity Rollups</strong></td>
+            <td>Built-in rollups by Role, Person, or Status with subtask dedup &amp; CSV export</td>
+            <td>Not included</td>
+          </tr>
+          <tr>
+            <td><strong>JQL Search Aliases</strong></td>
+            <td>Native JQL queries via <code>rtHasRoles</code>, <code>rtRoles</code>, <code>rtTotalRemSec</code></td>
+            <td>Custom field / JQL</td>
+          </tr>
+          <tr>
+            <td><strong>Bulk CSV Estimate Importer</strong></td>
+            <td>Built-in CSV importer with dry-run diff preview &amp; validation</td>
+            <td>Manual re-entry</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h2>Migrate Your Active Projects in 4 Steps</h2>
+    <ol>
+      <li>
+        <strong>Configure matching roles in RoleTrack Settings:</strong> Open your Jira project &rarr;
+        <em>Project settings</em> &rarr; <em>RoleTrack Settings</em> and add the roles your team uses
+        (e.g., Development, QA, Design, DevOps).
+      </li>
+      <li>
+        <strong>Export open issues &amp; estimates to CSV:</strong> Export active sprint/backlog issue keys and
+        per-role Original/Remaining estimates from Jira into a CSV file.
+      </li>
+      <li>
+        <strong>Dry-run in RoleTrack's Bulk CSV Importer:</strong> Open the <em>RoleTrack</em> project page,
+        paste or upload your CSV, and review the dry-run validation diff before writing a single change.
+      </li>
+      <li>
+        <strong>Apply &amp; verify native Time Tracking:</strong> Click apply to populate per-role estimates and
+        sync Jira's native Time Tracking totals, then uninstall the legacy Connect app when ready.
+      </li>
+    </ol>
+
+    <h2>Need Help With a Migration?</h2>
+    <p>
+      Email <a href="mailto:unicordion@proton.me">unicordion@proton.me</a> with your current role setup or CSV
+      column layout and we'll help you map it cleanly into RoleTrack.
+    </p>
+
+    <h2>Related Guides</h2>
+    <ul>
+      <li><a href="moving-from-agile-remaining-estimate-counter.html">Moving from Agile Remaining Estimate Counter to RoleTrack</a></li>
+      <li><a href="support.html">RoleTrack Documentation &amp; Support</a></li>
+      <li><a href="privacy.html">Privacy &amp; Zero-Egress Security Architecture</a></li>
+    </ul>
+  </main>
+
+  <footer>
+    <div class="footer-wrap">
+      <span>&copy; 2026 Unicordion. All rights reserved.</span>
+      <span>Contact: <a href="mailto:unicordion@proton.me">unicordion@proton.me</a></span>
+    </div>
+  </footer>
+</body>
+</html>
