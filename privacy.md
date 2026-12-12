@@ -2,7 +2,7 @@
 
 **Effective Date:** December 12, 2026  
 **Vendor:** Unicordion  
-**Contact:** bradpitcher@gmail.com
+**Contact:** unicordion@proton.me
 
 ## Overview
 RoleTrack is a pure **Atlassian Forge** application (**Runs on Atlassian**) with zero external servers, zero third-party analytics, and zero network egress. All app data stays exclusively inside your Jira Cloud site.
@@ -16,7 +16,7 @@ RoleTrack is a pure **Atlassian Forge** application (**Runs on Atlassian**) with
 RoleTrack does **not** copy, export, or store personal data (such as names, emails, or avatars) outside Jira. Role assignments store only opaque Atlassian `accountId` references inside Jira issue properties and are rendered live via Atlassian’s native UI components.
 
 ## Support Communications
-If you contact us at bradpitcher@gmail.com for support, we use your email address solely to respond to your request and never sell or share it with third parties.
+If you contact us at unicordion@proton.me for support, we use your email address solely to respond to your request and never sell or share it with third parties.
 
 ## Retention & Deletion
-Your Jira administrators control data retention and deletion directly inside Jira. Uninstalling RoleTrack immediately revokes access to your site. To request deletion of support emails, contact bradpitcher@gmail.com.
+Your Jira administrators control data retention and deletion directly inside Jira. Uninstalling RoleTrack immediately revokes access to your site. To request deletion of support emails, contact unicordion@proton.me.
